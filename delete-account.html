@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Delete your SharePay account</title>
+<!--
+  Copy this file to the root of the sharepay-invite repo (GitHub Pages) so it is served at
+  https://adeyemitech-hub.github.io/sharepay-invite/delete-account.html
+  That URL is what goes in the Play Console "Delete account URL" field and in
+  src/constants/app-config.ts (deleteAccountUrl).
+
+  TODO(go-live): replace BOTH occurrences of TODO_SUPPORT_EMAIL below with the real support inbox
+  (same value as AppConfig.supportEmail in the app).
+-->
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#D8ECE7;color:#10201C;font-family:-apple-system,system-ui,"Segoe UI",sans-serif}
+main{width:100%;max-width:440px;margin:24px;padding:28px;background:white;border-radius:20px;box-shadow:0 8px 24px #063f3820}
+h1{font-size:24px;margin:0 0 12px}h2{font-size:17px;margin:24px 0 8px}p,li{line-height:1.5;color:#455850}ol,ul{padding-left:20px;margin:0}li{margin:4px 0}a,button{font:inherit}.btn{display:block;width:100%;padding:14px;border-radius:12px;text-align:center;text-decoration:none;font-weight:600;margin-top:12px;border:0;cursor:pointer}
+.primary{background:#0C6B5E;color:white}.secondary{background:#e8f2ee;color:#063F38}
+.note{background:#fdf3e6;border-left:4px solid #E8A44C;border-radius:8px;padding:12px 14px;margin-top:12px}.note p{margin:0;color:#10201C}
+small{display:block;line-height:1.5;margin-top:12px;color:#455850}strong{color:#10201C}
+</style>
+</head>
+<body>
+<main>
+<h1>Delete your SharePay account</h1>
+<p>You can delete your account at any time, straight from the app. It takes under a minute.</p>
+
+<h2>In the app</h2>
+<ol>
+<li>Open SharePay and sign in.</li>
+<li>Tap the <strong>Account</strong> tab.</li>
+<li>Tap <strong>Delete account</strong>, type <strong>DELETE</strong>, and confirm.</li>
+</ol>
+<a class="btn primary" href="sharepay://account">Open SharePay</a>
+
+<h2>What gets deleted</h2>
+<ul>
+<li>Your login: email address, password and every signed-in session.</li>
+<li>Your name, which is replaced with “Deleted user”.</li>
+<li>Your notification settings and device push tokens.</li>
+<li>Your link to Stripe payouts in SharePay.</li>
+</ul>
+
+<h2>What we keep, and why</h2>
+<p>Payment, split and refund records stay with the trips they belong to, so the other travellers’ balances stay correct and any payment dispute can still be resolved. They are no longer linked to your name or email. Card details are never stored by SharePay; they are held by Stripe under its own privacy policy.</p>
+
+<div class="note"><p><strong>Before you delete:</strong> if you organise a trip with payments that haven’t been refunded, the app will ask you to refund them first so your members can still get their money back. If you only paid a share, nothing stops you deleting.</p></div>
+
+<h2>Can’t open the app?</h2>
+<p>Email us from the address you signed up with and ask us to delete your account. We’ll confirm by email once it’s done.</p>
+<a class="btn secondary" href="mailto:TODO_SUPPORT_EMAIL?subject=Delete%20my%20SharePay%20account">Email TODO_SUPPORT_EMAIL</a>
+<small>SharePay never holds your money: Stripe collects contributions and pays them out to the trip organiser directly.</small>
+</main>
+</body>
+</html>
